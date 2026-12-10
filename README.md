@@ -1,19 +1,20 @@
-&#x20;\<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Mahmudul%20Haque%20Sakib&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=AI%2FML%20Engineer%20%C2%B7%20Backend%20Developer%20%C2%B7%20Data%20Science&descSize=15&descAlignY=60](https://capsule-render.vercel.app/api?type=waving\&color=0:0f2027,50:203a43,100:2c5364\&height=200\&section=header\&text=Mahmudul%20Haque%20Sakib\&fontSize=40\&fontColor=ffffff\&fontAlignY=38\&desc=AI%2FML%20Engineer%20%C2%B7%20Backend%20Developer%20%C2%B7%20Data%20Science\&descSize=15\&descAlignY=60)" width="100%" alt="header"/>
+<div align="center">
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=Building+LLM-powered+applications;Developing+Agentic+AI+systems;Exploring+Computer+Vision+%26+Deep+Learning;Engineering+scalable+Python+backends;Turning+AI+research+into+real-world+solutions](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=16\&duration=3000\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=750\&lines=Building+LLM-powered+applications;Developing+Agentic+AI+systems;Exploring+Computer+Vision+%26+Deep+Learning;Engineering+scalable+Python+backends;Turning+AI+research+into+real-world+solutions)" alt="typing"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Mahmudul%20Haque%20Sakib&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=AI%2FML%20Engineer%20%C2%B7%20Backend%20Developer%20%C2%B7%20Data%20Science&descSize=15&descAlignY=60" width="100%" alt="header"/>
 
-\<br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=Building+LLM-powered+applications;Developing+Agentic+AI+systems;Exploring+Computer+Vision+%26+Deep+Learning;Engineering+scalable+Python+backends;Turning+AI+research+into+real-world+solutions" alt="typing"/>
 
-\<a href="[https://github.com/SAKIB0004](https://github.com/SAKIB0004)">\<img src="[https://img.shields.io/badge/GitHub-SAKIB0004-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-SAKIB0004-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>\</a>
-\<a href="[https://www.kaggle.com/mhsakib4](https://www.kaggle.com/mhsakib4)">\<img src="[https://img.shields.io/badge/Kaggle-Profile-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white](https://img.shields.io/badge/Kaggle-Profile-20BEFF?style=for-the-badge\&logo=kaggle\&logoColor=white)" alt="Kaggle"/>\</a>
-\<a href="[https://www.linkedin.com/in/mhsakib0004/](https://www.linkedin.com/in/mhsakib0004/)">\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>\</a>
-\<a href="mailto\:mahmudulhaque540\@gmail.com">\<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>\</a>
+<br/>
 
-\</div>
+<a href="https://github.com/SAKIB0004"><img src="https://img.shields.io/badge/GitHub-SAKIB0004-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://www.kaggle.com/mhsakib4"><img src="https://img.shields.io/badge/Kaggle-Profile-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/></a>
+<a href="https://www.linkedin.com/in/mhsakib0004/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:mahmudulhaque540@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
-\<br/>
+</div>
+
+<br/>
 
 ## About
 
@@ -23,246 +24,265 @@ I enjoy building end-to-end AI applications, from data preparation and model dev
 
 I also work with Python backend technologies to build scalable APIs, integrate AI models, and develop reliable applications.
 
-\<table width="100%">   \<tr>     \<td width="25%" valign="top" align="center">\<b>Applied AI\</b>\<br/>LLMs · RAG\<br/>NLP · Fine-tuning\</td>     \<td width="25%" valign="top" align="center">\<b>Computer Vision\</b>\<br/>Classification\<br/>Detection · Deep Learning\</td>     \<td width="25%" valign="top" align="center">\<b>Backend Engineering\</b>\<br/>Django · FastAPI\<br/>REST APIs · PostgreSQL\</td>     \<td width="25%" valign="top" align="center">\<b>Agentic AI\</b>\<br/>LangChain · LangGraph\<br/>MCP · Multi-Agent Systems\</td>   \</tr> \</table>
+<table width="100%">
+  <tr>
+    <td width="25%" valign="top" align="center"><b>Applied AI</b><br/>LLMs · RAG<br/>NLP · Fine-tuning</td>
+    <td width="25%" valign="top" align="center"><b>Computer Vision</b><br/>Classification<br/>Detection · Deep Learning</td>
+    <td width="25%" valign="top" align="center"><b>Backend Engineering</b><br/>Django · FastAPI<br/>REST APIs · PostgreSQL</td>
+    <td width="25%" valign="top" align="center"><b>Agentic AI</b><br/>LangChain · LangGraph<br/>MCP · Multi-Agent Systems</td>
+  </tr>
+</table>
 
-\<br/>
+<br/>
 
 ## Tech Stack
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv,django,fastapi,react,docker,redis,postgres,mysql,git,linux,flutter&perline=15](https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv,django,fastapi,react,docker,redis,postgres,mysql,git,linux,flutter\&perline=15)" alt="Core technology stack"/>
+<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv,django,fastapi,react,docker,redis,postgres,mysql,git,linux,flutter&perline=15" alt="Core technology stack"/>
 
-\<br/>\<br/>
+<br/><br/>
 
-\<table width="100%">
-&#x20; \<tr>
-&#x20;   \<td width="25%" align="left">\<b>Languages\</b>\</td>
-&#x20;   \<td align="left">
-&#x20;     \<img src="[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)" alt="Python"/>
-&#x20;     \<img src="[https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=flat-square\&logo=postgresql\&logoColor=white)" alt="SQL"/>
-&#x20;     \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)" alt="JavaScript"/>
-&#x20;     \<img src="[https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white](https://img.shields.io/badge/C-00599C?style=flat-square\&logo=c\&logoColor=white)" alt="C"/>
-&#x20;     \<img src="[https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white](https://img.shields.io/badge/C++-00599C?style=flat-square\&logo=cplusplus\&logoColor=white)" alt="C++"/>
-&#x20;     \<img src="[https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=flat-square\&logo=openjdk\&logoColor=white)" alt="Java"/>
-&#x20;   \</td>
-&#x20; \</tr>
-&#x20; \<tr>
-&#x20;   \<td align="left">\<b>Machine Learning\</b>\</td>
-&#x20;   \<td align="left">
-&#x20;     \<img src="[https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square\&logo=pytorch\&logoColor=white)" alt="PyTorch"/>
-&#x20;     \<img src="[https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square\&logo=tensorflow\&logoColor=white)" alt="TensorFlow"/>
-&#x20;     \<img src="[https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white](https://img.shields.io/badge/Keras-D00000?style=flat-square\&logo=keras\&logoColor=white)" alt="Keras"/>
-&#x20;     \<img src="[https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square\&logo=scikitlearn\&logoColor=white)" alt="Scikit-learn"/>
-&#x20;     \<img src="[https://img.shields.io/badge/XGBoost-337AB7?style=flat-square](https://img.shields.io/badge/XGBoost-337AB7?style=flat-square)" alt="XGBoost"/>
-&#x20;     \<img src="[https://img.shields.io/badge/SHAP-5C2D91?style=flat-square](https://img.shields.io/badge/SHAP-5C2D91?style=flat-square)" alt="SHAP"/>
-&#x20;     \<img src="[https://img.shields.io/badge/LIME-00C853?style=flat-square](https://img.shields.io/badge/LIME-00C853?style=flat-square)" alt="LIME"/>
-&#x20;     \<img src="[https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white](https://img.shields.io/badge/MLflow-0194E2?style=flat-square\&logo=mlflow\&logoColor=white)" alt="MLflow"/>
-&#x20;   \</td>
-&#x20; \</tr>
-&#x20; \<tr>
-&#x20;   \<td align="left">\<b>Generative AI & LLMs\</b>\</td>
-&#x20;   \<td align="left">
-&#x20;     \<img src="[https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square\&logo=huggingface\&logoColor=black)" alt="Hugging Face"/>
-&#x20;     \<img src="[https://img.shields.io/badge/Transformers-FFB000?style=flat-square](https://img.shields.io/badge/Transformers-FFB000?style=flat-square)" alt="Transformers"/>
-&#x20;     \<img src="[https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white](https://img.shields.io/badge/OpenAI-412991?style=flat-square\&logo=openai\&logoColor=white)" alt="OpenAI"/>
-&#x20;     \<img src="[https://img.shields.io/badge/Anthropic-191919?style=flat-square&logo=anthropic&logoColor=white](https://img.shields.io/badge/Anthropic-191919?style=flat-square\&logo=anthropic\&logoColor=white)" alt="Anthropic"/>
-&#x20;     \<img src="[https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white](https://img.shields.io/badge/Ollama-000000?style=flat-square\&logo=ollama\&logoColor=white)" alt="Ollama"/>
-&#x20;     \<img src="[https://img.shields.io/badge/LoRA%20%2F%20QLoRA-D84315?style=flat-square](https://img.shields.io/badge/LoRA%20%2F%20QLoRA-D84315?style=flat-square)" alt="LoRA and QLoRA"/>
-&#x20;     \<img src="[https://img.shields.io/badge/RAG-1976D2?style=flat-square](https://img.shields.io/badge/RAG-1976D2?style=flat-square)" alt="RAG"/>
-&#x20;     \<img src="[https://img.shields.io/badge/FAISS-0467DF?style=flat-square](https://img.shields.io/badge/FAISS-0467DF?style=flat-square)" alt="FAISS"/>
-&#x20;     \<img src="[https://img.shields.io/badge/ChromaDB-FF6446?style=flat-square](https://img.shields.io/badge/ChromaDB-FF6446?style=flat-square)" alt="ChromaDB"/>
-&#x20;     \<img src="[https://img.shields.io/badge/Pinecone-000000?style=flat-square](https://img.shields.io/badge/Pinecone-000000?style=flat-square)" alt="Pinecone"/>
-&#x20;   \</td>
-&#x20; \</tr>
-&#x20; \<tr>
-&#x20;   \<td align="left">\<b>Computer Vision\</b>\</td>
-&#x20;   \<td align="left">
-&#x20;     \<img src="[https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square\&logo=opencv\&logoColor=white)" alt="OpenCV"/>
-&#x20;     \<img src="[https://img.shields.io/badge/YOLO-111F68?style=flat-square](https://img.shields.io/badge/YOLO-111F68?style=flat-square)" alt="YOLO"/>
-&#x20;     \<img src="[https://img.shields.io/badge/Ultralytics-111F68?style=flat-square](https://img.shields.io/badge/Ultralytics-111F68?style=flat-square)" alt="Ultralytics"/>
-&#x20;     \<img src="[https://img.shields.io/badge/torchvision-EE4C2C?style=flat-square&logo=pytorch&logoColor=white](https://img.shields.io/badge/torchvision-EE4C2C?style=flat-square\&logo=pytorch\&logoColor=white)" alt="torchvision"/>
-&#x20;     \<img src="[https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square](https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square)" alt="MediaPipe"/>
-&#x20;     \<img src="[https://img.shields.io/badge/OCR-795548?style=flat-square](https://img.shields.io/badge/OCR-795548?style=flat-square)" alt="OCR"/>
-&#x20;     \<img src="[https://img.shields.io/badge/Vision%20Transformers-9C27B0?style=flat-square](https://img.shields.io/badge/Vision%20Transformers-9C27B0?style=flat-square)" alt="Vision Transformers"/>
-&#x20;   \</td>
-&#x20; \</tr>
-&#x20; \<tr>
-&#x20;   \<td align="left">\<b>Agentic AI\</b>\</td>
-&#x20;   \<td align="left">
-&#x20;     \<img src="[https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square\&logo=langchain\&logoColor=white)" alt="LangChain"/>
-&#x20;     \<img src="[https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)" alt="LangGraph"/>
-&#x20;     \<img src="[https://img.shields.io/badge/MCP-000000?style=flat-square](https://img.shields.io/badge/MCP-000000?style=flat-square)" alt="MCP"/>
-&#x20;     \<img src="[https://img.shields.io/badge/Tool%20Calling-2E7D32?style=flat-square](https://img.shields.io/badge/Tool%20Calling-2E7D32?style=flat-square)" alt="Tool Calling"/>
-&#x20;     \<img src="[https://img.shields.io/badge/Multi--Agent-](https://img.shields.io/badge/Multi--Agent-) C62828?style=flat-square" alt="Multi-Agent"/>
-&#x20;     \<img src="[https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white](https://img.shields.io/badge/Pydantic-E92063?style=flat-square\&logo=pydantic\&logoColor=white)" alt="Pydantic"/>
-&#x20;   \</td>
-&#x20; \</tr>
-&#x20; \<tr>
-&#x20;   \<td align="left">\<b>Backend Engineering\</b>\</td>
-&#x20;   \<td align="left">
-&#x20;     \<img src="[https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white](https://img.shields.io/badge/Django-092E20?style=flat-square\&logo=django\&logoColor=white)" alt="Django"/>
-&#x20;     \<img src="[https://img.shields.io/badge/DRF-A30000?style=flat-square](https://img.shields.io/badge/DRF-A30000?style=flat-square)" alt="Django REST Framework"/>
-&#x20;     \<img src="[https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=flat-square\&logo=fastapi\&logoColor=white)" alt="FastAPI"/>
-&#x20;     \<img src="[https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white](https://img.shields.io/badge/Celery-37814A?style=flat-square\&logo=celery\&logoColor=white)" alt="Celery"/>
-&#x20;     \<img src="[https://img.shields.io/badge/Redis-DD0031?style=flat-square&logo=redis&logoColor=white](https://img.shields.io/badge/Redis-DD0031?style=flat-square\&logo=redis\&logoColor=white)" alt="Redis"/>
-&#x20;     \<img src="[https://img.shields.io/badge/REST%20API-1565C0?style=flat-square](https://img.shields.io/badge/REST%20API-1565C0?style=flat-square)" alt="REST API"/>
-&#x20;     \<img src="[https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white](https://img.shields.io/badge/JWT-000000?style=flat-square\&logo=jsonwebtokens\&logoColor=white)" alt="JWT"/>
-&#x20;   \</td>
-&#x20; \</tr>
-&#x20; \<tr>
-&#x20;   \<td align="left">\<b>Frontend & Mobile\</b>\</td>
-&#x20;   \<td align="left">
-&#x20;     \<img src="[https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=flat-square\&logo=react\&logoColor=61DAFB)" alt="React"/>
-&#x20;     \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=flat-square\&logo=html5\&logoColor=white)" alt="HTML5"/>
-&#x20;     \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=flat-square\&logo=css3\&logoColor=white)" alt="CSS3"/>
-&#x20;     \<img src="[https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white](https://img.shields.io/badge/Flutter-02569B?style=flat-square\&logo=flutter\&logoColor=white)" alt="Flutter"/>
-&#x20;     \<img src="[https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white](https://img.shields.io/badge/Dart-0175C2?style=flat-square\&logo=dart\&logoColor=white)" alt="Dart"/>
-&#x20;   \</td>
-&#x20; \</tr>
-&#x20; \<tr>
-&#x20;   \<td align="left">\<b>Databases\</b>\</td>
-&#x20;   \<td align="left">
-&#x20;     \<img src="[https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square\&logo=postgresql\&logoColor=white)" alt="PostgreSQL"/>
-&#x20;     \<img src="[https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=flat-square\&logo=mysql\&logoColor=white)" alt="MySQL"/>
-&#x20;     \<img src="[https://img.shields.io/badge/Redis-DD0031?style=flat-square&logo=redis&logoColor=white](https://img.shields.io/badge/Redis-DD0031?style=flat-square\&logo=redis\&logoColor=white)" alt="Redis"/>
-&#x20;   \</td>
-&#x20; \</tr>
-&#x20; \<tr>
-&#x20;   \<td align="left">\<b>DevOps & Tools\</b>\</td>
-&#x20;   \<td align="left">
-&#x20;     \<img src="[https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-2496ED?style=flat-square\&logo=docker\&logoColor=white)" alt="Docker"/>
-&#x20;     \<img src="[https://img.shields.io/badge/Docker%20Compose-2496ED?style=flat-square&logo=docker&logoColor=white](https://img.shields.io/badge/Docker%20Compose-2496ED?style=flat-square\&logo=docker\&logoColor=white)" alt="Docker Compose"/>
-&#x20;     \<img src="[https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white](https://img.shields.io/badge/Nginx-009639?style=flat-square\&logo=nginx\&logoColor=white)" alt="Nginx"/>
-&#x20;     \<img src="[https://img.shields.io/badge/GitHub%20Actions-2671E5?style=flat-square&logo=githubactions&logoColor=white](https://img.shields.io/badge/GitHub%20Actions-2671E5?style=flat-square\&logo=githubactions\&logoColor=white)" alt="GitHub Actions"/>
-&#x20;     \<img src="[https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)" alt="Git"/>
-&#x20;     \<img src="[https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black](https://img.shields.io/badge/Linux-FCC624?style=flat-square\&logo=linux\&logoColor=black)" alt="Linux"/>
-&#x20;     \<img src="[https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square\&logo=powerbi\&logoColor=black)" alt="Power BI"/>
-&#x20;   \</td>
-&#x20; \</tr>
-\</table>
+<table width="100%">
+  <tr>
+    <td width="25%" align="left"><b>Languages</b></td>
+    <td align="left">
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+      <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL"/>
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
+      <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" alt="C"/>
+      <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"/>
+      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="left"><b>Machine Learning</b></td>
+    <td align="left">
+      <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"/>
+      <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
+      <img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white" alt="Keras"/>
+      <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
+      <img src="https://img.shields.io/badge/XGBoost-337AB7?style=flat-square" alt="XGBoost"/>
+      <img src="https://img.shields.io/badge/SHAP-5C2D91?style=flat-square" alt="SHAP"/>
+      <img src="https://img.shields.io/badge/LIME-00C853?style=flat-square" alt="LIME"/>
+      <img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white" alt="MLflow"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="left"><b>Generative AI & LLMs</b></td>
+    <td align="left">
+      <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face"/>
+      <img src="https://img.shields.io/badge/Transformers-FFB000?style=flat-square" alt="Transformers"/>
+      <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI"/>
+      <img src="https://img.shields.io/badge/Anthropic-191919?style=flat-square&logo=anthropic&logoColor=white" alt="Anthropic"/>
+      <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama"/>
+      <img src="https://img.shields.io/badge/LoRA%20%2F%20QLoRA-D84315?style=flat-square" alt="LoRA and QLoRA"/>
+      <img src="https://img.shields.io/badge/RAG-1976D2?style=flat-square" alt="RAG"/>
+      <img src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square" alt="FAISS"/>
+      <img src="https://img.shields.io/badge/ChromaDB-FF6446?style=flat-square" alt="ChromaDB"/>
+      <img src="https://img.shields.io/badge/Pinecone-000000?style=flat-square" alt="Pinecone"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="left"><b>Computer Vision</b></td>
+    <td align="left">
+      <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV"/>
+      <img src="https://img.shields.io/badge/YOLO-111F68?style=flat-square" alt="YOLO"/>
+      <img src="https://img.shields.io/badge/Ultralytics-111F68?style=flat-square" alt="Ultralytics"/>
+      <img src="https://img.shields.io/badge/torchvision-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="torchvision"/>
+      <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square" alt="MediaPipe"/>
+      <img src="https://img.shields.io/badge/OCR-795548?style=flat-square" alt="OCR"/>
+      <img src="https://img.shields.io/badge/Vision%20Transformers-9C27B0?style=flat-square" alt="Vision Transformers"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="left"><b>Agentic AI</b></td>
+    <td align="left">
+      <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain"/>
+      <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square" alt="LangGraph"/>
+      <img src="https://img.shields.io/badge/MCP-000000?style=flat-square" alt="MCP"/>
+      <img src="https://img.shields.io/badge/Tool%20Calling-2E7D32?style=flat-square" alt="Tool Calling"/>
+      <img src="https://img.shields.io/badge/Multi--Agent-C62828?style=flat-square" alt="Multi-Agent"/>
+      <img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white" alt="Pydantic"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="left"><b>Backend Engineering</b></td>
+    <td align="left">
+      <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django"/>
+      <img src="https://img.shields.io/badge/DRF-A30000?style=flat-square" alt="Django REST Framework"/>
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
+      <img src="https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white" alt="Celery"/>
+      <img src="https://img.shields.io/badge/Redis-DD0031?style=flat-square&logo=redis&logoColor=white" alt="Redis"/>
+      <img src="https://img.shields.io/badge/REST%20API-1565C0?style=flat-square" alt="REST API"/>
+      <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="left"><b>Frontend & Mobile</b></td>
+    <td align="left">
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
+      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/>
+      <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3"/>
+      <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter"/>
+      <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="left"><b>Databases</b></td>
+    <td align="left">
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
+      <img src="https://img.shields.io/badge/Redis-DD0031?style=flat-square&logo=redis&logoColor=white" alt="Redis"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="left"><b>DevOps & Tools</b></td>
+    <td align="left">
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
+      <img src="https://img.shields.io/badge/Docker%20Compose-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker Compose"/>
+      <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" alt="Nginx"/>
+      <img src="https://img.shields.io/badge/GitHub%20Actions-2671E5?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
+      <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
+      <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux"/>
+      <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI"/>
+    </td>
+  </tr>
+</table>
 
-\</div>
+</div>
 
-\<br/>
+<br/>
 
 ## Featured Projects
 
-\<table width="100%">
-&#x20; \<thead>
-&#x20;   \<tr>
-&#x20;     \<th width="35%" align="left">PROJECT\</th>
-&#x20;     \<th width="65%" align="left">OVERVIEW\</th>
-&#x20;   \</tr>
-&#x20; \</thead>
-&#x20; \<tbody>
-&#x20;   \<tr>
-&#x20;     \<td valign="top">
-&#x20;       \<h3>Medical Leaf Classification\</h3>
-&#x20;       \<a href="[https://github.com/SAKIB0004](https://github.com/SAKIB0004)">Explore GitHub ↗\</a>
-&#x20;     \</td>
-&#x20;     \<td valign="top">
-&#x20;       Deep learning-based classification of Bangladeshi medicinal plants using the BD MediLeaves dataset.
-&#x20;       \<br/>\<br/>
-&#x20;       Compared ResNet50, EfficientNet, VGG16 and DenseNet architectures. Achieved 99.50% accuracy using EfficientNet-B6.
-&#x20;       \<br/>\<br/>
-&#x20;       \<b>Python · PyTorch · EfficientNet · Computer Vision\</b>
-&#x20;     \</td>
-&#x20;   \</tr>
-&#x20;   \<tr>
-&#x20;     \<td valign="top">
-&#x20;       \<h3>MediBot\</h3>
-&#x20;       \<a href="[https://github.com/SAKIB0004](https://github.com/SAKIB0004)">Explore GitHub ↗\</a>
-&#x20;     \</td>
-&#x20;     \<td valign="top">
-&#x20;       AI-powered application focused on medical information and intelligent user interaction.
-&#x20;       \<br/>\<br/>
-&#x20;       \<b>Python · LLMs · RAG · AI Engineering\</b>
-&#x20;     \</td>
-&#x20;   \</tr>
-&#x20;   \<tr>
-&#x20;     \<td valign="top">
-&#x20;       \<h3>TaskBot SQL Agent\</h3>
-&#x20;       \<a href="[https://github.com/SAKIB0004](https://github.com/SAKIB0004)">Explore GitHub ↗\</a>
-&#x20;     \</td>
-&#x20;     \<td valign="top">
-&#x20;       LLM-powered SQL agent designed to understand natural language queries and interact with relational databases.
-&#x20;       \<br/>\<br/>
-&#x20;       \<b>Python · LangChain · LLMs · SQL\</b>
-&#x20;     \</td>
-&#x20;   \</tr>
-&#x20;   \<tr>
-&#x20;     \<td valign="top">
-&#x20;       \<h3>RAG Document Search\</h3>
-&#x20;       \<a href="[https://github.com/SAKIB0004](https://github.com/SAKIB0004)">Explore GitHub ↗\</a>
-&#x20;     \</td>
-&#x20;     \<td valign="top">
-&#x20;       Retrieval-Augmented Generation application for searching documents and generating context-aware responses.
-&#x20;       \<br/>\<br/>
-&#x20;       \<b>Python · Embeddings · Vector DB · RAG\</b>
-&#x20;     \</td>
-&#x20;   \</tr>
-&#x20;   \<tr>
-&#x20;     \<td valign="top">
-&#x20;       \<h3>Travel Planner\</h3>
-&#x20;       \<a href="[https://github.com/SAKIB0004](https://github.com/SAKIB0004)">Explore GitHub ↗\</a>
-&#x20;     \</td>
-&#x20;     \<td valign="top">
-&#x20;       AI-assisted travel planning application for generating contextual travel recommendations and itineraries.
-&#x20;       \<br/>\<br/>
-&#x20;       \<b>Python · LLMs · FastAPI · AI Integration\</b>
-&#x20;     \</td>
-&#x20;   \</tr>
-&#x20;   \<tr>
-&#x20;     \<td valign="top">
-&#x20;       \<h3>News Portal\</h3>
-&#x20;       \<a href="[https://github.com/SAKIB0004](https://github.com/SAKIB0004)">Explore GitHub ↗\</a>
-&#x20;     \</td>
-&#x20;     \<td valign="top">
-&#x20;       Backend-focused online news portal project with an emphasis on API architecture, editorial workflows, authentication, and database design.
-&#x20;       \<br/>\<br/>
-&#x20;       \<b>Django · DRF · PostgreSQL · Next.js\</b>
-&#x20;     \</td>
-&#x20;   \</tr>
-&#x20; \</tbody>
-\</table>
+<table width="100%">
+  <thead>
+    <tr>
+      <th width="35%" align="left">PROJECT</th>
+      <th width="65%" align="left">OVERVIEW</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td width="35%" valign="top">
+        <h3>Lemon Leaf Disease Detection</h3>
+        <a href="https://github.com/SAKIB0004/Full-Stack-AI-Lemon-Leaf-Disease-Detection">Explore Repository ↗</a>
+        <br/><br/>
+        <a href="https://github.com/SAKIB0004/lemon-leaf-disease-detection-ensemble-xai">Ensemble &amp; XAI Research ↗</a>
+      </td>
+      <td width="65%" valign="top">
+        Full-stack AI application for detecting and classifying lemon leaf diseases from uploaded images.
+        <br/><br/>
+        Provides image-based predictions with confidence scores and class probabilities. The companion research project explores weighted ensemble learning and explainable AI using Grad-CAM and Ablation-CAM.
+        <br/><br/>
+        <strong>Python · PyTorch · FastAPI · Next.js · Docker · XAI</strong>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top">
+        <h3>MediBot</h3>
+        <a href="https://github.com/SAKIB0004/Gen_AI_MediBot">Explore Repository ↗</a>
+      </td>
+      <td valign="top">
+        Medical textbook question-answering application that uses Retrieval-Augmented Generation to produce source-grounded responses.
+        <br/><br/>
+        Includes Pinecone vector search, similarity-threshold checks, conversational context, and fallback responses when retrieved evidence is insufficient.
+        <br/><br/>
+        <strong>Python · LangChain · Groq · Pinecone · RAG · Streamlit</strong>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top">
+        <h3>TaskBot SQL Agent</h3>
+        <a href="https://github.com/SAKIB0004/taskbot-sql-agent">Explore Repository ↗</a>
+      </td>
+      <td valign="top">
+        AI-powered task management assistant that lets users manage tasks through natural-language conversations.
+        <br/><br/>
+        Supports task creation, retrieval, updates, and deletion through an LLM agent connected to SQL database tools.
+        <br/><br/>
+        <strong>Python · LangChain · LangGraph · Groq · SQLite · Streamlit</strong>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top">
+        <h3>RAG Document Search</h3>
+        <a href="https://github.com/SAKIB0004/RAG-Document-Search">Explore Repository ↗</a>
+      </td>
+      <td valign="top">
+        Agentic Retrieval-Augmented Generation application for document-grounded question answering.
+        <br/><br/>
+        Supports PDF, text, and web content ingestion, semantic retrieval with FAISS, LangGraph workflow orchestration, and source-aware responses.
+        <br/><br/>
+        <strong>Python · LangGraph · FAISS · Hugging Face · Groq · Streamlit</strong>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top">
+        <h3>Multi-Agent Travel Planner</h3>
+        <a href="https://github.com/SAKIB0004/Travel-Planner-Using-LangGraph-and-FastApi">Explore Repository ↗</a>
+      </td>
+      <td valign="top">
+        Multi-agent AI travel planning system that generates data-grounded travel itineraries.
+        <br/><br/>
+        Uses a coordinator and specialist agents to combine destination, weather, currency, transportation, and cultural information from external APIs.
+        <br/><br/>
+        <strong>Python · LangGraph · FastAPI · Groq · Pydantic · Streamlit</strong>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top">
+        <h3>Phone Intelligence RAG</h3>
+        <a href="https://github.com/SAKIB0004/phone-intelligence-rag">Explore Repository ↗</a>
+      </td>
+      <td valign="top">
+        AI-powered Samsung phone specification and review system combining web scraping, structured data storage, and retrieval-augmented generation.
+        <br/><br/>
+        Uses PostgreSQL for structured phone records, ChromaDB for semantic retrieval, and LangGraph to orchestrate specification lookup and review generation.
+        <br/><br/>
+        <strong>Python · FastAPI · PostgreSQL · ChromaDB · LangChain · LangGraph · Groq</strong>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
-\<br/>
+<br/>
 
 ## Research & Publications
 
-\<table width="100%">
-&#x20; \<thead>
-&#x20;   \<tr>
-&#x20;     \<th align="left">PUBLICATION\</th>
-&#x20;     \<th align="center">AREA\</th>
-&#x20;   \</tr>
-&#x20; \</thead>
-&#x20; \<tbody>
-&#x20;   \<tr>
-&#x20;     \<td valign="top">
-&#x20;       \<b>KidneyStoneNet\</b>
-&#x20;       \<br/>\<br/>
-&#x20;       Research publication in \*Innovations in Data Analytics\*, Springer (2026).
-&#x20;       \<br/>\<br/>
-&#x20;       \<b>Medical Image Analysis · Deep Learning\</b>
-&#x20;     \</td>
-&#x20;     \<td align="center" valign="middle">Medical AI\</td>
-&#x20;   \</tr>
-&#x20;   \<tr>
-&#x20;     \<td valign="top">
-&#x20;       \<b>Bangladeshi Medicinal Plant Classification\</b>
-&#x20;       \<br/>\<br/>
-&#x20;       Deep learning experiments using the BD MediLeaves dataset, evaluating multiple CNN architectures for medicinal plant recognition.
-&#x20;       \<br/>\<br/>
-&#x20;       \<b>EfficientNet-B6 · 99.50% accuracy\</b>
-&#x20;     \</td>
-&#x20;     \<td align="center" valign="middle">Computer Vision\</td>
-&#x20;   \</tr>
-&#x20; \</tbody>
-\</table>
+<table width="100%">
+  <thead>
+    <tr>
+      <th align="left">PUBLICATION</th>
+      <th align="center">AREA</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td valign="top">
+        <b>KidneyStoneNet</b>
+        <br/><br/>
+        Research publication in *Innovations in Data Analytics*, Springer (2026).
+        <br/><br/>
+        <b>Medical Image Analysis · Deep Learning</b>
+      </td>
+      <td align="center" valign="middle">Medical AI</td>
+    </tr>
+    <tr>
+      <td valign="top">
+        <b>Bangladeshi Medicinal Plant Classification</b>
+        <br/><br/>
+        Deep learning experiments using the BD MediLeaves dataset, evaluating multiple CNN architectures for medicinal plant recognition.
+        <br/><br/>
+        <b>EfficientNet-B6 · 99.50% accuracy</b>
+      </td>
+      <td align="center" valign="middle">Computer Vision</td>
+    </tr>
+  </tbody>
+</table>
 
-\<br/>
+<br/>
 
 ## Experience
 
@@ -277,89 +297,100 @@ I also work with Python backend technologies to build scalable APIs, integrate A
 - Working with Python and Django-based backend development.
 - Gaining practical experience in API development and full-stack application workflows.
 
-\<br/>
+<br/>
 
 ## Education & Achievements
 
-\<table width="100%">
-&#x20; \<tr>
-&#x20;   \<td width="55%" valign="top">
-&#x20;     \<b>B.Sc. in Computer Science and Engineering\</b>\<br/>
-&#x20;     East West University\<br/>
-&#x20;     Major: Data Science\<br/>
-&#x20;     February 2022 – December 2025\<br/>\<br/>
-&#x20;     \<b>CGPA: 3.68 / 4.00\</b>
-&#x20;   \</td>
-&#x20;   \<td width="45%" valign="top">
-&#x20;     \<b>Academic Scholarships\</b>\<br/>
-&#x20;     Full Tuition Merit Scholarship\<br/>
-&#x20;     Merit Scholarship (GPA 3.90+)\<br/>
-&#x20;     Medha Lalon Scholarship
-&#x20;   \</td>
-&#x20; \</tr>
-\</table>
+<table width="100%">
+  <tr>
+    <td width="55%" valign="top">
+      <b>B.Sc. in Computer Science and Engineering</b><br/>
+      East West University<br/>
+      Major: Data Science<br/>
+      February 2022 – December 2025<br/><br/>
+      <b>CGPA: 3.68 / 4.00</b>
+    </td>
+    <td width="45%" valign="top">
+      <b>Academic Scholarships</b><br/>
+      Full Tuition Merit Scholarship<br/>
+      Merit Scholarship (GPA 3.90+)<br/>
+      Medha Lalon Scholarship
+    </td>
+  </tr>
+</table>
 
-\<br/>
+<br/>
 
 ## Competitive Programming
 
-\<table width="100%">
-&#x20; \<tr>
-&#x20;   \<td align="center" width="33%">
-&#x20;     \<b>700+\</b>\<br/>
-&#x20;     \<sub>Problems Solved\</sub>
-&#x20;   \</td>
-&#x20;   \<td align="center" width="33%">
-&#x20;     \<b>Pupil\</b>\<br/>
-&#x20;     \<sub>Codeforces\</sub>
-&#x20;   \</td>
-&#x20;   \<td align="center" width="33%">
-&#x20;     \<b>2★\</b>\<br/>
-&#x20;     \<sub>CodeChef\</sub>
-&#x20;   \</td>
-&#x20; \</tr>
-\</table>
+<table width="100%">
+  <tr>
+    <td align="center" width="33%">
+      <b>700+</b><br/>
+      <sub>Problems Solved</sub>
+    </td>
+    <td align="center" width="33%">
+      <b>Pupil</b><br/>
+      <sub>Codeforces</sub>
+    </td>
+    <td align="center" width="33%">
+      <b>2★</b><br/>
+      <sub>CodeChef</sub>
+    </td>
+  </tr>
+</table>
 
-\<br/>
+<br/>
 
 ## Technical Profiles
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://codeforces.com/profile/L0K11](https://codeforces.com/profile/L0K11)">\<img src="[https://img.shields.io/badge/Codeforces-Profile-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white](https://img.shields.io/badge/Codeforces-Profile-1F8ACB?style=for-the-badge\&logo=codeforces\&logoColor=white)" alt="Codeforces"/>\</a>
-\<a href="[https://www.codechef.com/users/mhsakib_12](https://www.codechef.com/users/mhsakib_12)">\<img src="[https://img.shields.io/badge/CodeChef-Profile-5B4638?style=for-the-badge&logo=codechef&logoColor=white](https://img.shields.io/badge/CodeChef-Profile-5B4638?style=for-the-badge\&logo=codechef\&logoColor=white)" alt="CodeChef"/>\</a>
-\<a href="[https://leetcode.com/u/mhsakib4](https://leetcode.com/u/mhsakib4)">\<img src="[https://img.shields.io/badge/LeetCode-Profile-000000?style=for-the-badge&logo=leetcode&logoColor=orange](https://img.shields.io/badge/LeetCode-Profile-000000?style=for-the-badge\&logo=leetcode\&logoColor=orange)" alt="LeetCode"/>\</a>
-\<a href="[https://www.kaggle.com/mhsakib4](https://www.kaggle.com/mhsakib4)">\<img src="[https://img.shields.io/badge/Kaggle-Profile-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white](https://img.shields.io/badge/Kaggle-Profile-20BEFF?style=for-the-badge\&logo=kaggle\&logoColor=white)" alt="Kaggle"/>\</a>
+<a href="https://codeforces.com/profile/L0K11"><img src="https://img.shields.io/badge/Codeforces-Profile-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"/></a>
+<a href="https://www.codechef.com/users/mhsakib_12"><img src="https://img.shields.io/badge/CodeChef-Profile-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"/></a>
+<a href="https://leetcode.com/u/mhsakib4"><img src="https://img.shields.io/badge/LeetCode-Profile-000000?style=for-the-badge&logo=leetcode&logoColor=orange" alt="LeetCode"/></a>
+<a href="https://www.kaggle.com/mhsakib4"><img src="https://img.shields.io/badge/Kaggle-Profile-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/></a>
 
-\</div>
+</div>
 
-\<br/>
+<br/>
 
 ## GitHub Statistics
 
-\<div align="center">
+<table>
+  <tr>
+    <td width="33%" align="center">
+      <img src="https://github-stats-extended.vercel.app/api?username=SAKIB0004&show_icons=true&theme=tokyonight&hide_border=true" width="100%" alt="GitHub Stats"/>
+    </td>
+    <td width="33%" align="center">
+      <img src="https://streak-stats.demolab.com?user=SAKIB0004&theme=tokyonight&hide_border=true" width="100%" alt="GitHub Streak"/>
+    </td>
+    <td width="33%" align="center">
+      <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=SAKIB0004&layout=compact&theme=tokyonight&hide_border=true" width="100%" alt="Top Languages"/>
+    </td>
+  </tr>
+</table>
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=SAKIB0004&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=SAKIB0004\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Stats"/>
-\<img width="49%" src="[https://nirzak-streak-stats.vercel.app/?user=SAKIB0004&theme=tokyonight&hide_border=true](https://nirzak-streak-stats.vercel.app/?user=SAKIB0004\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak"/>
+<br/>
 
-\<img width="45%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=SAKIB0004&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=SAKIB0004\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages"/>
-
-\</div>
-
-\<br/>
-
-\<div align="center">
+<div align="center">
 
 ### Let's build something meaningful
 
 Interested in **AI Engineering, Machine Learning, Generative AI, Backend Development, and Research collaborations.**
 
-\<a href="[https://github.com/SAKIB0004](https://github.com/SAKIB0004)">\<img src="[https://img.shields.io/badge/GitHub-Explore%20Code-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Explore%20Code-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>\</a>
-\<a href="[https://www.linkedin.com/in/mhsakib0004/](https://www.linkedin.com/in/mhsakib0004/)">\<img src="[https://img.shields.io/badge/LinkedIn-Let](https://img.shields.io/badge/LinkedIn-Let)'s%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>\</a>
-\<a href="mailto\:mahmudulhaque540\@gmail.com">\<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>\</a>
+<a href="https://github.com/SAKIB0004"><img src="https://img.shields.io/badge/GitHub-Explore%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/mhsakib0004/"><img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:mahmudulhaque540@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
-\<i>Learn · Experiment · Engineer · Deploy\</i>
+<br/>
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0f2027,50:203a43,100:2c5364\&height=110\&section=footer)" width="100%" alt="footer"/>
+<i>Learn · Experiment · Engineer · Deploy</i>
 
-\</div>
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=110&section=footer" width="100%" alt="footer"/>
+
+</div>
+
+</div>
