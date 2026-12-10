@@ -346,16 +346,15 @@ I also work with Python backend technologies to build scalable APIs, integrate A
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=SAKIB0004&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
-<img width="49%" src="https://nirzak-streak-stats.vercel.app/?user=SAKIB0004&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=SAKIB0004&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
 
-<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SAKIB0004&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+<img width="49%" src="https://streak-stats.demolab.com?user=SAKIB0004&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+
+<img width="45%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=SAKIB0004&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
 
 </div>
 
 <br/>
-
-<div align="center">
 
 ### Let's build something meaningful
 
