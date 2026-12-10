@@ -360,6 +360,8 @@ I also work with Python backend technologies to build scalable APIs, integrate A
 
 <br/>
 
+<div align="center">
+
 ### Let's build something meaningful
 
 Interested in **AI Engineering, Machine Learning, Generative AI, Backend Development, and Research collaborations.**
@@ -368,8 +370,14 @@ Interested in **AI Engineering, Machine Learning, Generative AI, Backend Develop
 <a href="https://www.linkedin.com/in/mhsakib0004/"><img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:mahmudulhaque540@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
+<br/>
+
 <i>Learn · Experiment · Engineer · Deploy</i>
 
+<br/>
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=110&section=footer" width="100%" alt="footer"/>
+
+</div>
 
 </div>
