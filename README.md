@@ -1,4 +1,4 @@
- <div align="center">
+<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Mahmudul%20Haque%20Sakib&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=AI%2FML%20Engineer%20%C2%B7%20Backend%20Developer%20%C2%B7%20Data%20Science&descSize=15&descAlignY=60" width="100%" alt="header"/>
 
@@ -155,86 +155,10 @@ I also work with Python backend technologies to build scalable APIs, integrate A
 
 ## Featured Projects
 
-<table width="100%">
-  <thead>
-    <tr>
-      <th width="35%" align="left">PROJECT</th>
-      <th width="65%" align="left">OVERVIEW</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td valign="top">
-        <h3>Medical Leaf Classification</h3>
-        <a href="https://github.com/SAKIB0004">Explore GitHub ↗</a>
-      </td>
-      <td valign="top">
-        Deep learning-based classification of Bangladeshi medicinal plants using the BD MediLeaves dataset.
-        <br/><br/>
-        Compared ResNet50, EfficientNet, VGG16 and DenseNet architectures. Achieved 99.50% accuracy using EfficientNet-B6.
-        <br/><br/>
-        <b>Python · PyTorch · EfficientNet · Computer Vision</b>
-      </td>
-    </tr>
-    <tr>
-      <td valign="top">
-        <h3>MediBot</h3>
-        <a href="https://github.com/SAKIB0004">Explore GitHub ↗</a>
-      </td>
-      <td valign="top">
-        AI-powered application focused on medical information and intelligent user interaction.
-        <br/><br/>
-        <b>Python · LLMs · RAG · AI Engineering</b>
-      </td>
-    </tr>
-    <tr>
-      <td valign="top">
-        <h3>TaskBot SQL Agent</h3>
-        <a href="https://github.com/SAKIB0004">Explore GitHub ↗</a>
-      </td>
-      <td valign="top">
-        LLM-powered SQL agent designed to understand natural language queries and interact with relational databases.
-        <br/><br/>
-        <b>Python · LangChain · LLMs · SQL</b>
-      </td>
-    </tr>
-    <tr>
-      <td valign="top">
-        <h3>RAG Document Search</h3>
-        <a href="https://github.com/SAKIB0004">Explore GitHub ↗</a>
-      </td>
-      <td valign="top">
-        Retrieval-Augmented Generation application for searching documents and generating context-aware responses.
-        <br/><br/>
-        <b>Python · Embeddings · Vector DB · RAG</b>
-      </td>
-    </tr>
-    <tr>
-      <td valign="top">
-        <h3>Travel Planner</h3>
-        <a href="https://github.com/SAKIB0004">Explore GitHub ↗</a>
-      </td>
-      <td valign="top">
-        AI-assisted travel planning application for generating contextual travel recommendations and itineraries.
-        <br/><br/>
-        <b>Python · LLMs · FastAPI · AI Integration</b>
-      </td>
-    </tr>
-    <tr>
-      <td valign="top">
-        <h3>News Portal</h3>
-        <a href="https://github.com/SAKIB0004">Explore GitHub ↗</a>
-      </td>
-      <td valign="top">
-        Backend-focused online news portal project with an emphasis on API architecture, editorial workflows, authentication, and database design.
-        <br/><br/>
-        <b>Django · DRF · PostgreSQL · Next.js</b>
-      </td>
-    </tr>
-  </tbody>
-</table>
+\<table width="100%">   \<thead>     \<tr>       \<th width="35%" align="left">PROJECT\</th>       \<th width="65%" align="left">OVERVIEW\</th>     \</tr>   \</thead>   \<tbody>     \<tr>       \<td valign="top">         \<h3>Lemon Leaf Disease Detection\</h3>         \<a href="[https://github.com/SAKIB0004/Full-Stack-AI-Lemon-Leaf-Disease-Detection](https://github.com/SAKIB0004/Full-Stack-AI-Lemon-Leaf-Disease-Detection)">Explore Repository ↗\</a>         \<br/>\<br/>         \<a href="[https://github.com/SAKIB0004/lemon-leaf-disease-detection-ensemble-xai](https://github.com/SAKIB0004/lemon-leaf-disease-detection-ensemble-xai)">Ensemble & XAI Research ↗\</a>       \</td>       \<td valign="top">         Full-stack AI application for detecting and classifying lemon leaf diseases from uploaded images.         \<br/>\<br/>         Deep learning inference with confidence scores, class probabilities, and an integrated web interface. Also explored weighted ensemble learning and explainable AI using Grad-CAM and Ablation-CAM.         \<br/>\<br/>         \<b>Python · PyTorch · FastAPI · Next.js · Docker · XAI\</b>       \</td>     \</tr>     \<tr>       \<td valign="top">         \<h3>MediBot\</h3>         \<a href="[https://github.com/SAKIB0004/Gen_AI_MediBot](https://github.com/SAKIB0004/Gen_AI_MediBot)">Explore Repository ↗\</a>       \</td>       \<td valign="top">         Medical textbook question-answering application using Retrieval-Augmented Generation to generate source-grounded responses.         \<br/>\<br/>         Pinecone vector search, similarity threshold checks, conversational memory, and hallucination-aware fallback responses.         \<br/>\<br/>         \<b>Python · LangChain · Groq · Pinecone · RAG · Streamlit\</b>       \</td>     \</tr>     \<tr>       \<td valign="top">         \<h3>TaskBot SQL Agent\</h3>         \<a href="[https://github.com/SAKIB0004/taskbot-sql-agent](https://github.com/SAKIB0004/taskbot-sql-agent)">Explore Repository ↗\</a>       \</td>       \<td valign="top">         AI-powered task management assistant that allows users to perform database operations using natural language.         \<br/>\<br/>         Supports conversational task creation, retrieval, updates, and deletion through SQL database tools and an AI agent.         \<br/>\<br/>         \<b>Python · LangChain · LangGraph · Groq · SQLite · Streamlit\</b>       \</td>     \</tr>     \<tr>       \<td valign="top">         \<h3>RAG Document Search\</h3>         \<a href="[https://github.com/SAKIB0004/RAG-Document-Search](https://github.com/SAKIB0004/RAG-Document-Search)">Explore Repository ↗\</a>       \</td>       \<td valign="top">         Agentic Retrieval-Augmented Generation application for document-grounded question answering.         \<br/>\<br/>         Supports PDF, text, and web document ingestion, semantic search, LangGraph orchestration, and source-aware responses.         \<br/>\<br/>         \<b>Python · LangGraph · FAISS · Hugging Face · Groq · Streamlit\</b>       \</td>     \</tr>     \<tr>       \<td valign="top">         \<h3>Multi-Agent Travel Planner\</h3>         \<a href="[https://github.com/SAKIB0004/Travel-Planner-Using-LangGraph-and-FastApi](https://github.com/SAKIB0004/Travel-Planner-Using-LangGraph-and-FastApi)">Explore Repository ↗\</a>       \</td>       \<td valign="top">         Multi-agent AI travel planning system that generates data-grounded travel itineraries.         \<br/>\<br/>         Coordinator agent and specialist agents integrate weather, destination, currency, transportation, and cultural information through external APIs.         \<br/>\<br/>         \<b>Python · LangGraph · FastAPI · Groq · Pydantic · Streamlit\</b>       \</td>     \</tr>     \<tr>       \<td valign="top">         \<h3>Phone Intelligence RAG\</h3>         \<a href="[https://github.com/SAKIB0004/phone-intelligence-rag](https://github.com/SAKIB0004/phone-intelligence-rag)">Explore Repository ↗\</a>       \</td>       \<td valign="top">         AI-powered Samsung phone specification and review system combining web scraping, structured data storage, and retrieval-augmented generation.         \<br/>\<br/>         PostgreSQL-backed phone data, ChromaDB semantic retrieval, conversational Q&A, and a LangGraph-based multi-agent review workflow.         \<br/>\<br/>         \<b>Python · FastAPI · PostgreSQL · ChromaDB · LangChain · LangGraph · Groq\</b>       \</td>     \</tr>   \</tbody> \</table>
 
-<br/>
+\<br/>
+
 
 ## Research & Publications
 
