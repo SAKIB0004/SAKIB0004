@@ -344,15 +344,19 @@ I also work with Python backend technologies to build scalable APIs, integrate A
 
 ## GitHub Statistics
 
-<div align="center">
-
-<img width="49%" src="https://github-stats-extended.vercel.app/api?username=SAKIB0004&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
-
-<img width="49%" src="https://streak-stats.demolab.com?user=SAKIB0004&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-
-<img width="45%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=SAKIB0004&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
-
-</div>
+<table>
+  <tr>
+    <td width="33%" align="center">
+      <img src="https://github-stats-extended.vercel.app/api?username=SAKIB0004&show_icons=true&theme=tokyonight&hide_border=true" width="100%" alt="GitHub Stats"/>
+    </td>
+    <td width="33%" align="center">
+      <img src="https://streak-stats.demolab.com?user=SAKIB0004&theme=tokyonight&hide_border=true" width="100%" alt="GitHub Streak"/>
+    </td>
+    <td width="33%" align="center">
+      <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=SAKIB0004&layout=compact&theme=tokyonight&hide_border=true" width="100%" alt="Top Languages"/>
+    </td>
+  </tr>
+</table>
 
 <br/>
 
